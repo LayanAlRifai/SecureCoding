@@ -1,0 +1,8 @@
+# ShipTrack Configuration File
+# Generated on: 2026-05-30T17:36:38.451508200
+password.minLength=8
+password.minUppercase=1
+password.minLowercase=1
+password.minDigits=1
+password.minSpecial=1
+security.maxLoginAttempts=3
